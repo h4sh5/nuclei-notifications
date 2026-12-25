@@ -66,6 +66,7 @@ http/cves/2026/CVE-2026-116512.yaml
 http/cves/2026/CVE-2026-116625.yaml
 http/cves/2026/CVE-2026-118203.yaml
 http/cves/2026/CVE-2026-118421.yaml
+http/cves/2026/CVE-2026-119155.yaml
 http/cves/2026/CVE-2026-120701.yaml
 http/cves/2026/CVE-2026-120705.yaml
 http/cves/2026/CVE-2026-120706.yaml
@@ -110,9 +111,11 @@ http/cves/2026/CVE-2026-25253.yaml
 http/cves/2026/CVE-2026-25887.yaml
 http/cves/2026/CVE-2026-3872.yaml
 http/cves/2026/CVE-2026-41901.yaml
+http/cves/2026/CVE-2026-44573.yaml
 http/cves/2026/CVE-2026-54237.yaml
 http/cves/2026/CVE-2026-58115.yaml
 http/cves/2026/CVE-2026-61689.yaml
+http/cves/2026/CVE-2026-64854.yaml
 http/cves/2026/CVE-2026-65014.yaml
 http/cves/2026/CVE-2026-68524.yaml
 http/cves/2026/CVE-2026-69157.yaml
@@ -134,6 +137,8 @@ http/cves/2026/CVE-2026-89324.yaml
 http/cves/2026/CVE-2026-93399.yaml
 http/cves/2026/CVE-2026-93680.yaml
 http/cves/2026/CVE-2026-94503.yaml
+http/cves/2026/CVE-2026-94599.yaml
+http/cves/2026/CVE-2026-95858.yaml
 http/cves/2026/CVE-2026-97875.yaml
 http/default-logins/bookstack/bookstack-default-login.yaml
 http/default-logins/domoticz/domoticz-default-login.yaml
@@ -162,6 +167,7 @@ http/exposed-panels/glance-dashboard-panel.yaml
 http/exposed-panels/logto-panel.yaml
 http/exposed-panels/navidrome-panel.yaml
 http/exposed-panels/netbox-panel.yaml
+http/exposed-panels/nezha-panel.yaml
 http/exposed-panels/ombi-panel.yaml
 http/exposed-panels/policy-reporter-ui.yaml
 http/exposed-panels/readeck-panel.yaml
@@ -169,6 +175,7 @@ http/exposed-panels/tandoor-recipes-panel.yaml
 http/exposed-panels/whoogle-search-panel.yaml
 http/exposures/apis/kedro-viz-exposure.yaml
 http/exposures/apis/litellm-api-key-detect.yaml
+http/exposures/apis/mastra-api-exposure.yaml
 http/exposures/apis/nats-monitoring-exposure.yaml
 http/iot/trane-tracer-sc-detect.yaml
 http/misconfiguration/anythingllm-default-jwt-admin.yaml
@@ -208,6 +215,7 @@ http/technologies/cloudcli-ui-detect.yaml
 http/technologies/f5-ai-guardrails-detect.yaml
 http/technologies/gemini-balance-detect.yaml
 http/technologies/hanko-detect.yaml
+http/technologies/mastra-detect.yaml
 http/technologies/nebula-gate-detect.yaml
 http/technologies/new-api-detect.yaml
 http/technologies/omniroute-detect.yaml
